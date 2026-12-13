@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Forja Tech">
+  <!-- Logotipo original Forja Tech: chama estilizada sobre base de bigorna, desenhado para este projeto. -->
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#26221f"/>
+  <path d="M32 8c1 8-7 11-7 19a7 7 0 0 0 14 0c0-3-2-5-3-7 4 2 8 6 8 11a12 12 0 0 1-24 0C20 19 30 16 32 8z" fill="#e8720c"/>
+  <path d="M14 46h36v4H14z" fill="#f5f0ea"/>
+  <path d="M22 52h20v4H22z" fill="#f5f0ea"/>
+</svg>
