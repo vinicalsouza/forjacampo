@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ForjaCampo: diagnóstico guiado, checklist de campo e orçamento na hora para técnicos e prestadores de serviço. Funciona offline, dados só no aparelho.">
+<meta name="theme-color" content="#e8720c">
+<title>ForjaCampo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/logo-forja.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+<a class="skip-link" href="#app">Pular para o conteúdo</a>
+
+<header class="app-header">
+  <img id="business-logo" class="app-logo" src="assets/logo-forja.svg" alt="" width="40" height="40">
+  <div class="app-title">
+    <span id="business-name" class="business-name">ForjaCampo</span>
+    <span class="app-subtitle">Diagnóstico • Checklist • Orçamento</span>
+  </div>
+</header>
+
+<nav class="app-nav" aria-label="Navegação principal">
+  <button type="button" data-nav="home">Início</button>
+  <button type="button" data-nav="diagnose">Diagnosticar</button>
+  <button type="button" data-nav="checklists">Checklists</button>
+  <button type="button" data-nav="budgets">Orçamentos</button>
+  <button type="button" data-nav="history">Histórico</button>
+  <button type="button" data-nav="clients">Clientes</button>
+  <button type="button" data-nav="catalog">Catálogo</button>
+  <button type="button" data-nav="settings">Ajustes</button>
+</nav>
+
+<main id="app" class="app-main"></main>
+
+<p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+<div id="print-area" aria-hidden="true"></div>
+
+<noscript>
+  <p class="noscript-msg">O ForjaCampo precisa de JavaScript para funcionar. Ative o JavaScript do navegador e recarregue a página.</p>
+</noscript>
+
+<script type="module" src="js/core/ui.js"></script>
+</body>
+</html>
